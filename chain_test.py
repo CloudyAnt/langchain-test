@@ -1,7 +1,6 @@
 from dotenv import load_dotenv
 
 from agents.common.types import Context
-from agents.mock_weather_forecaster.agent import create_mock_weather_forecaster
 from agents.weather_forecaster.agent import create_qweather_forecaster
 
 load_dotenv()
