@@ -61,8 +61,8 @@ def get_city_current_weather(city, superior_adm) -> str:
     if response.status_code == 200:
         resp_body = json.loads(response.text, object_hook=lambda d: SimpleNamespace(**d))
         now = resp_body.now
-        return (f"It's {now.text} in {city}. Current temperature is {now.temp}, feels like {now.feelsLike}."
-                f"Humidity is {now.humidity}. Wind direction is {now.windDir} and scale is {now.windScale}.")
+        return (f"It's {now.text} in {city}. Current temperature is {now.temp}, feels like {now.feelsLike}. "
+                f"Humidity is {now.humidity}. Wind direction is {now.windDir} and scale is {now.windScale}. ")
     else:
         print(f"Failed to get city weather, status: {response.status_code}, response text: {response.text}")
         return "Cannot get current weather due to api call failed."

@@ -5,6 +5,7 @@ from dataclasses import dataclass
 class Context:
     """Custom runtime context schema."""
     user_id: str
+    user_role: str # user/expert
 
 # We use a dataclass here, but Pydantic models are also supported.
 @dataclass
